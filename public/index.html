@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BesAIde</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <section class="hero">
+
+            <h1 class="besaide-logo" aria-label="BesAIde">
+              Bes<span>AI</span>de
+            </h1>
+
+            <p class="headline">
+                AI that sees what you see.
+            </p>
+
+            <p class="subline">
+                No more explaining what you're already looking at.
+            </p>
+
+        </section>
+
+        <section class="ask-card">
+
+            <label for="questionInput">
+                How can I help?
+            </label>
+
+            <div class="ask-row">
+
+                <input
+                    id="questionInput"
+                    type="text"
+                    value="Where should I click next?"
+                    placeholder="What should I do next?">
+
+                <button id="askButton">
+                    Guide me
+                </button>
+
+            </div>
+
+            <p class="trust-line">
+                BesAIde only looks when you ask.
+            </p>
+
+        </section>
+
+        <p id="status" class="status">
+            Ready when you are.
+        </p>
+
+        <section id="viewer" class="viewer hidden">
+            <canvas id="screenCanvas"></canvas>
+        </section>
+
+        <section id="emptyState" class="empty-state">
+
+            <p>
+                Nothing to show yet.
+            </p>
+
+            <span>
+                Ask BesAIde whenever you'd like another pair of eyes.
+            </span>
+
+        </section>
+
+    </main>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

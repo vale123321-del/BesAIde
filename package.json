@@ -1,0 +1,31 @@
+{
+  "name": "besaide",
+  "displayName": "BesAIde",
+  "version": "0.0.1",
+  "description": "AI that sees what you see.",
+  "type": "module",
+  "author": "Valerio Reis",
+  "license": "MIT",
+  "homepage": "https://github.com/ValerioReis/BesAIde",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ValerioReis/BesAIde.git"
+  },
+  "keywords": [
+    "ai",
+    "assistant",
+    "vision",
+    "computer-vision",
+    "productivity",
+    "guidance",
+    "screen",
+    "accessibility"
+  ],
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
